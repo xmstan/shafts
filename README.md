@@ -1,6 +1,6 @@
 # Shafts
 
-Shafts is a macOS-native SSH tunnel manager for developers who need reliable local (-L), remote (-R), and dynamic (-D / SOCKS) forwards with a menu bar workflow. It uses the system `ssh` binary, runs SSH via argv (no shell strings), and supports key files or temporary password prompts (passwords are used only for the current session).
+Shafts is a macOS-native SSH tunnel manager for anyone who need reliable local (-L), remote (-R), and dynamic (-D / SOCKS) forwards with a menu bar workflow. It uses the system `ssh` binary, runs SSH via argv (no shell strings), and supports key files or temporary password prompts (passwords are used only for the current session).
 
 ## Features
 - Create/manage local (-L), remote (-R), and dynamic (-D) tunnels
