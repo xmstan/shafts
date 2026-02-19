@@ -11,6 +11,9 @@ Shafts is a macOS-native SSH tunnel manager for anyone who need reliable local (
 - Import/export JSON configs
 - Menu bar tray with quick start/stop
 
+## Download
+Grab the latest release from [Releases](https://github.com/xmstan/shafts/releases).
+
 ## Build & Run
 Prereqs:
 - Node.js + npm
