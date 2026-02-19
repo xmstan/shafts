@@ -39,3 +39,7 @@ src-tauri/.env.*
 .idea/
 .vscode/
 
+# Coding Agents
+.claude/
+.gemini/
+.codex/
